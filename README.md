@@ -22,4 +22,4 @@ Lower-priced flights and stays departing from Abidjan. [Source code](https://git
 
 ---
 
-[Portfolio](https://gadjico.netlify.app) and [LinkedIn](https://www.linkedin.com/in/alpha-oumar-gadjico-436226375/)
+[Portfolio](https://gadjico.emploisdubai.com) and [LinkedIn](https://www.linkedin.com/in/alpha-oumar-gadjico-436226375/)
